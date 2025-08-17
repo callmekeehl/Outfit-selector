@@ -76,7 +76,13 @@ class _HomePageState extends State<HomePage> {
     return Scaffold(
       appBar: AppBar(
         backgroundColor: Colors.yellow,
-        title: Text("Select your outfit", style: TextStyle(color: Colors.grey, fontSize: 30.sp, fontWeight: FontWeight.bold),),
+        title: Row(
+          mainAxisAlignment: MainAxisAlignment.center,
+          children: [
+            Text("Quick", style: TextStyle(color: Colors.purple, fontSize: 30.sp, fontWeight: FontWeight.bold),),
+            Text("Buy", style: TextStyle(color: Colors.orange, fontSize: 30.sp, fontWeight: FontWeight.bold),)
+          ],
+        ),
       ),
       body: Center(
         child: Column(
